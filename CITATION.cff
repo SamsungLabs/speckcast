@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you find SpecKCast useful in your research, please cite our paper."
+title: "SpecKCast: Spectral Kalman Forecasting for Diffusion Acceleration"
+type: software
+authors:
+  - family-names: Rajabi
+    given-names: Javad
+  - family-names: Karaimer
+    given-names: Hakki Can
+  - family-names: Lindell
+    given-names: David B.
+  - family-names: Taati
+    given-names: Babak
+  - family-names: Brown
+    given-names: Michael S.
+url: "https://rajabi2001.github.io/speckcast/"
+repository-code: "https://github.com/SamsungLabs/speckcast"
+license: CC-BY-NC-SA-4.0
+preferred-citation:
+  type: conference-paper
+  title: "SpecKCast: Spectral Kalman Forecasting for Diffusion Acceleration"
+  authors:
+    - family-names: Rajabi
+      given-names: Javad
+    - family-names: Karaimer
+      given-names: Hakki Can
+    - family-names: Lindell
+      given-names: David B.
+    - family-names: Taati
+      given-names: Babak
+    - family-names: Brown
+      given-names: Michael S.
+  collection-title: "International Conference on Learning Representations (ICLR)"
+  year: 2027
+  url: "https://arxiv.org/abs/2610.26837"
